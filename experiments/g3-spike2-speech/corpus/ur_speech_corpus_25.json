@@ -1,0 +1,32 @@
+{
+  "version": "1.0",
+  "purpose": "G3 Spike 2 synthetic Pakistani Urdu speech synthesis evaluation corpus (25 messages)",
+  "language": "ur-PK",
+  "messages": [
+    {"id": "UR-01", "category": "short", "text": "سلام، آپ کیسے ہیں؟"},
+    {"id": "UR-02", "category": "short", "text": "جی، میں بالکل ٹھیک ہوں۔"},
+    {"id": "UR-03", "category": "short", "text": "ابھی پانچ منٹ میں کال کرتا ہوں۔"},
+    {"id": "UR-04", "category": "short", "text": "بہت شکریہ، اللہ حافظ۔"},
+    {"id": "UR-05", "category": "short", "text": "جی ضرور، کوئی مسئلہ نہیں۔"},
+    {"id": "UR-06", "category": "logistics", "text": "میں شام چھ بجے لبرٹی چوک پہنچ جاؤں گا۔"},
+    {"id": "UR-07", "category": "logistics", "text": "میٹنگ کل صبح ساڑھے دس بجے شروع ہوگی۔"},
+    {"id": "UR-08", "category": "logistics", "text": "بل کی رقم تین ہزار پانچ سو روپے ہے۔"},
+    {"id": "UR-09", "category": "logistics", "text": "برائے مہربانی گیٹ نمبر چار کے باہر انتظار کریں۔"},
+    {"id": "UR-10", "category": "logistics", "text": "بارش کی وجہ سے ٹریفک کافی سست ہے۔"},
+    {"id": "UR-11", "category": "proper_nouns", "text": "اسلام آباد سے لاہور کی بس رات نو بجے نکلے گی۔"},
+    {"id": "UR-12", "category": "proper_nouns", "text": "احمد نے کراچی سے پیکج بھجوا دیا ہے۔"},
+    {"id": "UR-13", "category": "proper_nouns", "text": "کل راولپنڈی کرکٹ اسٹیڈیم میں میچ ہے۔"},
+    {"id": "UR-14", "category": "proper_nouns", "text": "ڈاکٹر سارہ سے اپائنٹمنٹ جمعرات کو ہے۔"},
+    {"id": "UR-15", "category": "proper_nouns", "text": "پشاور موڑ کے قریب نئی دکان کھلی ہے۔"},
+    {"id": "UR-16", "category": "numbers", "text": "آرڈر نمبر چالیس پچاسی دو تیار ہو چکا ہے۔"},
+    {"id": "UR-17", "category": "numbers", "text": "تاریخ پچیس دسمبر دو ہزار چھبیس کو چھٹی ہوگی۔"},
+    {"id": "UR-18", "category": "numbers", "text": "درجہ حرارت آج پینتیس ڈگری تک جا سکتا ہے۔"},
+    {"id": "UR-19", "category": "numbers", "text": "صرف پندرہ فیصد بیٹری باقی رہ گئی ہے۔"},
+    {"id": "UR-20", "category": "numbers", "text": "پروگرام دو گھنٹے اور تیس منٹ چلے گا۔"},
+    {"id": "UR-21", "category": "multi_sentence", "text": "سلام! میں آج دفتر سے تھوڑا دیر سے نکلوں گا۔ اگر آپ کو کوئی چیز بازار سے منگوانی ہو تو ابھی پیغام بھیج دیں۔ میں واپسی پر لیتا آؤں گا۔"},
+    {"id": "UR-22", "category": "multi_sentence", "text": "کل کی کلاس آن لائن ہوگی۔ لنک صبح نو بجے گروپ میں شیئر کر دیا جائے گا۔ برائے مہربانی وقت پر جوائن کریں۔"},
+    {"id": "UR-23", "category": "multi_sentence", "text": "آپ کا پارسل آج دوپہر تک پہنچ جائے گا۔ اگر گھر پر کوئی موجود نہ ہو تو رائیڈر کو متبادل نمبر بتا دیں۔"},
+    {"id": "UR-24", "category": "multi_sentence", "text": "ہفتے کے آخر میں سب دوست مل کر کھانے کا پروگرام بنا رہے ہیں۔ کیا آپ شام سات بجے فارغ ہوں گے؟"},
+    {"id": "UR-25", "category": "multi_sentence", "text": "بجلی کا کام صبح دس بجے سے دوپہر ایک بجے تک جاری رہے گا۔ اس دوران اپنے فون پہلے سے چارج کر لیں۔"}
+  ]
+}
