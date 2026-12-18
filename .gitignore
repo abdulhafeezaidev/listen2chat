@@ -1,0 +1,31 @@
+# Secrets & local credentials (NEVER commit)
+.env
+.env.*
+!.env.example
+*service-account*.json
+*credentials*.json
+*.pem
+*.key
+*.jks
+*.keystore
+local.properties
+
+# Python / Experiments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+experiments/*/results/
+
+# Android / Gradle (future G3/G4)
+.gradle/
+build/
+**/build/
+.idea/
+*.iml
+captures/
+.cxx/
+
+# OS
+.DS_Store
+Thumbs.db
