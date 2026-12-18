@@ -1,0 +1,71 @@
+{
+  "metadata": {
+    "corpus_id": "listen2chat-g3-spike1-en-ur-v1",
+    "description": "50 synthetic English chat messages crafted for Pakistani Urdu translation quality and latency benchmarking. Contains ZERO real private conversations.",
+    "source_language": "en",
+    "target_language": "ur-PK",
+    "strata": [
+      "short_casual",
+      "logistics_numbers",
+      "slang_expressions",
+      "names_urls_emojis",
+      "multi_sentence"
+    ]
+  },
+  "messages": [
+    {"id": "S01", "stratum": "short_casual", "text": "Hey, did you reach home safely?"},
+    {"id": "S02", "stratum": "short_casual", "text": "Yes, just got here."},
+    {"id": "S03", "stratum": "short_casual", "text": "Call me when you are free."},
+    {"id": "S04", "stratum": "short_casual", "text": "Sorry, I missed your call earlier."},
+    {"id": "S05", "stratum": "short_casual", "text": "How is your mother feeling today?"},
+    {"id": "S06", "stratum": "short_casual", "text": "Please send me the photo when you can."},
+    {"id": "S07", "stratum": "short_casual", "text": "We are waiting outside the gate."},
+    {"id": "S08", "stratum": "short_casual", "text": "Thanks a lot for helping out!"},
+    {"id": "S09", "stratum": "short_casual", "text": "Let us talk after dinner."},
+    {"id": "S10", "stratum": "short_casual", "text": "Good morning! Have a blessed day."},
+
+    {"id": "L01", "stratum": "logistics_numbers", "text": "The meeting is moved to 3:30 PM tomorrow."},
+    {"id": "L02", "stratum": "logistics_numbers", "text": "Please pay 4,500 rupees at the counter before Friday."},
+    {"id": "L03", "stratum": "logistics_numbers", "text": "Your parcel order #84921 will arrive between 2 PM and 5 PM."},
+    {"id": "L04", "stratum": "logistics_numbers", "text": "Bring 2 kg of apples and 1 dozen eggs on your way back."},
+    {"id": "L05", "stratum": "logistics_numbers", "text": "The electricity will be out from 10:00 AM to 1:00 PM for maintenance."},
+    {"id": "L06", "stratum": "logistics_numbers", "text": "Flight PK-304 is delayed by 45 minutes."},
+    {"id": "L07", "stratum": "logistics_numbers", "text": "Take 1 tablet after breakfast and 1 after dinner for 5 days."},
+    {"id": "L08", "stratum": "logistics_numbers", "text": "The school fee deadline is 15th January; late fee is 500 rupees."},
+    {"id": "L09", "stratum": "logistics_numbers", "text": "Our room number is 204 on the second floor, right next to the lift."},
+    {"id": "L10", "stratum": "logistics_numbers", "text": "We need to leave by 7:15 AM sharp or we will hit heavy traffic."},
+
+    {"id": "E01", "stratum": "slang_expressions", "text": "brb, grabbing a quick cup of tea."},
+    {"id": "E02", "stratum": "slang_expressions", "text": "idk if he is coming tonight, lmk when you find out."},
+    {"id": "E03", "stratum": "slang_expressions", "text": "No worries at all, take your time!"},
+    {"id": "E04", "stratum": "slang_expressions", "text": "My bad, I totally forgot to reply to your text."},
+    {"id": "E05", "stratum": "slang_expressions", "text": "I am stuck in crazy traffic right now, running 20 mins late."},
+    {"id": "E06", "stratum": "slang_expressions", "text": "That sounds like a solid plan, count me in."},
+    {"id": "E07", "stratum": "slang_expressions", "text": "Heads up: the main road near the market is blocked today."},
+    {"id": "E08", "stratum": "slang_expressions", "text": "Pls double-check the file before you send it over."},
+    {"id": "E09", "stratum": "slang_expressions", "text": "Long time no see! We should catch up this weekend."},
+    {"id": "E10", "stratum": "slang_expressions", "text": "Fingers crossed the weather stays cool this evening."},
+
+    {"id": "N01", "stratum": "names_urls_emojis", "text": "Bilal and Ayesha are driving from Lahore to Islamabad tonight."},
+    {"id": "N02", "stratum": "names_urls_emojis", "text": "Meet us at Centaurus Mall entrance B near the parking area."},
+    {"id": "N03", "stratum": "names_urls_emojis", "text": "Dr. Tariq's clinic in Saddar, Rawalpindi is open until 9 PM."},
+    {"id": "N04", "stratum": "names_urls_emojis", "text": "Congratulations on your new job! 🎉👏 So proud of you!"},
+    {"id": "N05", "stratum": "names_urls_emojis", "text": "Here is the location map: https://maps.example.com/place/karachi-clifton"},
+    {"id": "N06", "stratum": "names_urls_emojis", "text": "Uncle Usman asked if Fatima can bring the documents tomorrow."},
+    {"id": "N07", "stratum": "names_urls_emojis", "text": "Please check the timetable at https://portal.example.edu.pk/schedule before Monday."},
+    {"id": "N08", "stratum": "names_urls_emojis", "text": "My phone battery is at 5% 🔋 I will message you once I plug it in."},
+    {"id": "N09", "stratum": "names_urls_emojis", "text": "Send the receipt to Hamza on WhatsApp or email billing@example.com."},
+    {"id": "N10", "stratum": "names_urls_emojis", "text": "Rain just started in Peshawar 🌧️ drive carefully everyone!"},
+
+    {"id": "M01", "stratum": "multi_sentence", "text": "Hi everyone, just a reminder that the family dinner is at our house this Saturday at 8 PM. Please let me know if anyone has food allergies or needs a ride from the station. We are really looking forward to seeing all of you."},
+    {"id": "M02", "stratum": "multi_sentence", "text": "I spoke to the mechanic about the car. He said the brake pads need to be replaced and the oil change is also due. It will take about three hours and cost around 12,000 rupees. Should I tell him to go ahead?"},
+    {"id": "M03", "stratum": "multi_sentence", "text": "Dear parent, your child's parent-teacher meeting is scheduled for Thursday between 9 AM and 12 PM in Hall A. Please bring the signed progress card and arrive ten minutes early to avoid waiting in line."},
+    {"id": "M04", "stratum": "multi_sentence", "text": "I tried calling the internet support helpline twice, but the line kept dropping. They finally sent a message saying a technician will visit our street tomorrow morning to fix the fiber cable."},
+    {"id": "M05", "stratum": "multi_sentence", "text": "Before you leave for the airport, make sure you have your passport, printed ticket, and national ID card in your hand carry. Do not put the power bank in your checked luggage because security will remove it."},
+    {"id": "M06", "stratum": "multi_sentence", "text": "The doctor reviewed your blood test report and said everything looks mostly normal, except your vitamin D is quite low. She recommended taking one supplement capsule every week for two months and getting morning sunlight."},
+    {"id": "M07", "stratum": "multi_sentence", "text": "We finished setting up the shop for tomorrow's opening. The banner is up, the lights are working, and all the shelves are stocked. If you can come by around 10 AM to help welcome guests, that would be amazing."},
+    {"id": "M08", "stratum": "multi_sentence", "text": "Sorry for the late notice, but the electricity transformer in our block tripped again. My laptop only has thirty minutes of battery left, so I am sending you the updated slides now before the Wi-Fi goes down."},
+    {"id": "M09", "stratum": "multi_sentence", "text": "Please do not click on that link claiming you won a free prize. It is a scam message trying to steal bank details. Delete it right away and warn grandfather not to share any one-time password with anyone."},
+    {"id": "M10", "stratum": "multi_sentence", "text": "Thank you for visiting the clinic today. Your follow-up appointment is booked for next Wednesday at 11:30 AM. Remember to fast for eight hours before the morning lab test and drink only plain water."}
+  ]
+}
