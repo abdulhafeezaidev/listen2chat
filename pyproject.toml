@@ -1,0 +1,20 @@
+[project]
+name = "listen2chat"
+version = "0.2.0"
+description = "Accessible English-to-Urdu chat translation and speech playback reference architecture"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = [
+    "backend/translation-proxy/tests",
+    "experiments/g3-spike1-translation",
+    "experiments/g3-spike2-speech",
+]
+pythonpath = [
+    "backend/translation-proxy",
+]
+addopts = "-ra --strict-markers"
+markers = [
+    "privacy: tests enforcing ADR-004 and ADR-008 zero-content-leakage invariants",
+    "contract: API request/response and header contract tests",
+]
