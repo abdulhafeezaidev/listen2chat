@@ -1,0 +1,33 @@
+apiVersion: serving.knative.dev/v1
+kind: Service
+metadata:
+  name: listen2chat-translation-proxy
+  annotations:
+    run.googleapis.com/ingress: all
+spec:
+  template:
+    metadata:
+      annotations:
+        autoscaling.knative.dev/minScale: "0"
+        autoscaling.knative.dev/maxScale: "10"
+        run.googleapis.com/execution-environment: gen2
+    spec:
+      containerConcurrency: 50
+      timeoutSeconds: 15
+      containers:
+        - image: gcr.io/PROJECT_ID/listen2chat-translation-proxy:latest
+          ports:
+            - containerPort: 8080
+          env:
+            - name: L2C_ENV
+              value: production
+            - name: L2C_TRANSLATION_PROVIDER
+              value: google
+            - name: L2C_SPEECH_PROVIDER
+              value: azure
+            - name: L2C_MAX_CHARS
+              value: "4000"
+          resources:
+            limits:
+              cpu: "1"
+              memory: 512Mi
