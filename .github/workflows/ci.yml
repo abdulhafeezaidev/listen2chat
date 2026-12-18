@@ -1,0 +1,30 @@
+name: Listen2Chat CI
+
+on:
+  push:
+    branches: [master, main]
+  pull_request:
+    branches: [master, main]
+
+jobs:
+  python-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install backend dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r backend/translation-proxy/requirements.txt pytest
+
+      - name: Run full test suite (backend + G3 spikes + privacy canaries)
+        run: pytest -v
+
+      - name: Verify Spike 1 dry-run benchmark
+        run: python experiments/g3-spike1-translation/run_spike1_benchmark.py --dry-run
